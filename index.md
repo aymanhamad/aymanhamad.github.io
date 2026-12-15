@@ -1,4 +1,4 @@
-# Ayman | Technical Communication Portfolio
+# Ayman Hamad| Technical Communication Portfolio
 
 ## About Me
 
