@@ -17,12 +17,8 @@
 - Technical editing and proofreading
 - Knowledge base development
 
-## [Portfolio](portfolio.md)
+## [Portfolio](https://github.com/aymanhamad/Ayman-Hamad-Portfolio)
 
-- Technical Writing
-- API Documentation
-- Technical Translation
-- Technical Editing
 
 ## Contact
 
