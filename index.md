@@ -26,5 +26,5 @@
 
 ## Contact
 
-### Connect with me on [LinkedIn](https://www.linkedin.com/in/aymanhamad)
-### [ayman.hamad@gmail.com](mailto:ayman.hamad@gmail.com)
+- Connect with me on [LinkedIn](https://www.linkedin.com/in/aymanhamad)
+- [ayman.hamad@gmail.com](mailto:ayman.hamad@gmail.com)
