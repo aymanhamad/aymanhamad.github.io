@@ -6,11 +6,7 @@
 
 # Ayman Hamad | Technical Communication Portfolio
 
-## About Me
-
-I specialize in technical communication for software
-and information technology, with a focus on technical
-writing, translation, and editing.
+## [About Me](about.md)
 
 ## Professional Services
 
