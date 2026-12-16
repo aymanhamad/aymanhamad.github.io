@@ -1,4 +1,4 @@
 ## Portfolio
 
-- [User Guid](portfolio/StokkFlo-User-Guide.pdf)
+- [User Guide](portfolio/StokkFlo-User-Guide.pdf)
 
