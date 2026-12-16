@@ -8,16 +8,16 @@ With a background in engineering and software development, I bring technical und
 
 
 My services include:
-• Technical writing and software documentation
-• Technical content writing and articles
-• Technical research and report writing
-• English–Arabic technical translation
-• Technical editing and proofreading
+- Technical writing and software documentation
+- Technical content writing and articles
+- Technical research and report writing
+- English–Arabic technical translation
+- Technical editing and proofreading
 
 My primary areas of interest and expertise include:
-• Software and information technology
-• Engineering and technology
-• Energy and sustainability
+- Software and information technology
+- Engineering and technology
+- Energy and sustainability
 
 My approach is based on technical accuracy, clarity, consistency, and attention to detail. I take the time to understand the subject matter, the intended audience, and the client's objectives before developing content that serves a practical purpose.
 
