@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/profile.jpg"
+  <img src="images/Ayman-Hamad.jpg"
        alt="Profile photo"
        style="width:150px; height:150px; border-radius:50%; object-fit:cover;">
 </p>
