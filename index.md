@@ -1,7 +1,8 @@
-<link rel="stylesheet" href="style.css">
-<img src="images/Ayman-Hamad.jpg"
-     alt="Profile photo"
-     class="profile-image">
+<p align="center">
+  <img src="images/profile.jpg"
+       alt="Profile photo"
+       style="width:150px; height:150px; border-radius:50%; object-fit:cover;">
+</p>
 
 # Ayman Hamad | Technical Communication Portfolio
 
