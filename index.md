@@ -1,3 +1,4 @@
+<link rel="stylesheet" href="style.css">
 <img src="images/Ayman-Hamad.jpg"
      alt="Profile photo"
      class="profile-image">
