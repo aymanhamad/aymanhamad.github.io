@@ -31,4 +31,4 @@ writing, translation, and editing.
 
 ## Contact
 
-Connect with me on LinkedIn.
+Connect with me on [LinkedIn](https://www.linkedin.com/in/aymanhamad).
