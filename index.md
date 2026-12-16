@@ -1,3 +1,7 @@
+<img src="images/Ayman-Hamad.jpg"
+     alt="Profile photo"
+     class="profile-image">
+
 # Ayman Hamad | Technical Communication Portfolio
 
 ## About Me
