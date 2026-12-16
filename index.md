@@ -23,7 +23,6 @@
 - API Documentation
 - Technical Translation
 - Technical Editing
-- Visual Communication
 
 ## Contact
 
