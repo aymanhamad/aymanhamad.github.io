@@ -17,7 +17,7 @@
 - Technical editing and proofreading
 - Knowledge base development
 
-## Portfolio
+## [Portfolio](portfolio.md)
 
 - Technical Writing
 - API Documentation
