@@ -4,7 +4,8 @@
        style="width:150px; height:150px; border-radius:50%; object-fit:cover;">
 </p>
 
-# Ayman Hamad | Technical Communication Portfolio
+# Ayman Hamad
+# Software Engineer | Technical Consultant | Technical Writer
 
 ## [About Me](about.md)
 
