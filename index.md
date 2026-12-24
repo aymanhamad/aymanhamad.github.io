@@ -7,10 +7,7 @@
 # Ayman Hamad
 ## Software Engineer | Technical Consultant | Technical Writer
 
-## [About Me](about.md)
-
-## [Professional Services](services.md)
-
+- Software development
 - Software documentation
 - User guides and manuals
 - API documentation
@@ -18,10 +15,13 @@
 - Technical editing and proofreading
 - Knowledge base development
 
+## [About Me](about.md)
+
+## [Professional Services](services.md)
+
 ## [Portfolio](https://github.com/aymanhamad/Ayman-Hamad-Portfolio)
 
 
 ## Contact
-
 - [LinkedIn](https://www.linkedin.com/in/aymanhamad)
 - [ayman.hamad@gmail.com](mailto:ayman.hamad@gmail.com)
